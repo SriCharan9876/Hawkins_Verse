@@ -53,7 +53,7 @@ Users can authenticate using Google OAuth, browse character cards, and chat with
   👉 [https://hawkins-verse.vercel.app](https://hawkins-verse.vercel.app/)
 
 - **GitHub Repository**:  
-  👉 https://github.com/SriCharan9876/HawkinsVerse
+  👉 https://github.com/SriCharan9876/Hawkins_Verse
 
 ---
 
